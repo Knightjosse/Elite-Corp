@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EliteCorp - Premium Shopping</title>
+  <style>
+    /* Reset and Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #f8f8f8;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header */
+    header {
+      background: #1a1a1a;
+      color: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #e0b100;
+    }
+
+    nav a {
+      margin-left: 25px;
+      color: #f0f0f0;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #e0b100;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1606813909357-5c1a9ff39220?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+      color: white;
+      padding: 100px 40px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    .hero a {
+      display: inline-block;
+      background: #e0b100;
+      color: #1a1a1a;
+      padding: 12px 25px;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    .hero a:hover {
+      background: #cfa300;
+    }
+
+    /* Product Section */
+    .products {
+      padding: 60px 40px;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .products h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .product {
+      background: #f4f4f4;
+      padding: 20px;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .product h3 {
+      margin: 10px 0;
+      font-size: 20px;
+    }
+
+    .product p {
+      color: #555;
+    }
+
+    .price {
+      color: #e0b100;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    /* About */
+    .about {
+      padding: 60px 40px;
+      background: #fafafa;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 700px;
+      margin: 0 auto;
+      color: #666;
+    }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 20px 10px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+      .hero p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">EliteCorp</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Welcome to EliteCorp</h1>
+    <p>Discover premium products for your elite lifestyle.</p>
+    <a href="#products">Shop Now</a>
+  </section>
+
+  <!-- Product Section -->
+  <section class="products" id="products">
+    <h2>Featured Products</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Product 1" />
+        <h3>Luxury Watch</h3>
+        <p>Elegant and timeless design.</p>
+        <div class="price">$499</div>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Product 2" />
+        <h3>Leather Handbag</h3>
+        <p>Crafted from premium materials.</p>
+        <div class="price">$299</div>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/300x200" alt="Product 3" />
+        <h3>Smartphone Pro</h3>
+        <p>High-end features and sleek design.</p>
+        <div class="price">$999</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About EliteCorp</h2>
+    <p>EliteCorp is your go-to destination for high-quality, luxurious products tailored to suit your elite lifestyle. From fashion to tech, we offer a curated selection of premium items for those who demand the best.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>&copy; 2025 EliteCorp. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
